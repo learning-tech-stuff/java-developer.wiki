@@ -427,9 +427,26 @@ A variable that is declared as static is called a static variable. It cannot be 
 * switch
 
 ## Functions
+[Methods](https://www.javatpoint.com/method-in-java)
 ## Loops
+[Link](https://www.javatpoint.com/java-for-loop)
 ## Exception Handling
+[Link](https://www.geeksforgeeks.org/exceptions-in-java/)
 ## DataStructures
+* [Link 1](https://www.javatpoint.com/data-structure-tutorial)
+* [Link 2](https://www.geeksforgeeks.org/data-structures/)
+* [Repo](https://github.com/learning-tech-stuff/computer-science)
 ## OOP, Interfaces, Classes
+### OOP
+[Link])(https://www.geeksforgeeks.org/object-oriented-programming-oops-concept-in-java/)
+### Interface
+[Link](https://www.geeksforgeeks.org/interfaces-in-java/)
+### Classes
+[Link](https://www.javatpoint.com/object-and-class-in-java)
+### Objects
+[Link](https://www.geeksforgeeks.org/classes-objects-java/)
 ## Packages
+[Link](https://www.javatpoint.com/package)
 ## Working with Files and APIs
+* [Link](https://www.marcobehler.com/guides/java-files)
+* [Link](https://www.javatpoint.com/java-file-class)
