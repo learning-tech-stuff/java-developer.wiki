@@ -390,16 +390,23 @@ This part is done with ChatGPT help. If you need any more information you can fi
    }
 ```
 
-
-
-
-
-
-
-
-
-
 ## DataTypes and Variables
+### Data Types
+![image](https://github.com/learning-tech-stuff/java-developer/assets/16106932/aafd4fcc-9804-48e3-b4f5-43239d966e45)
+
+#### Primitive DT
+* boolean data type
+* byte data type
+* char data type
+* short data type
+* int data type
+* long data type
+* float data type
+* double data type
+![image](https://github.com/learning-tech-stuff/java-developer/assets/16106932/f7d76b13-0db5-4144-8903-81e9b0e3b8ab)
+
+#### Non Primitive
+The non-primitive data types include [Classes](https://www.javatpoint.com/object-and-class-in-java), [Interfaces](https://www.javatpoint.com/interface-in-java), and [Arrays](https://www.javatpoint.com/array-in-java).
 ## Conditionals
 ## Functions
 ## Loops
